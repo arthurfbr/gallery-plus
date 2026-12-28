@@ -54,6 +54,10 @@ export default function App() {
 			<div>
 				<InputText icon={SearchIcon} placeholder="Buscar foto"/>
 			</div>
+
+			<div>
+				<InputCheckbox />
+			</div>
 		</div>
 	);
 }
